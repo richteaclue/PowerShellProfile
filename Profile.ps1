@@ -109,3 +109,5 @@ if ($LASTEXITCODE -ne 0 -or -not $zoxideInit) {
 }
 $global:__zoxide_hooked = 0
 Invoke-Expression ($zoxideInit | Out-String)
+
+$env:EDITOR = "code.exe"
